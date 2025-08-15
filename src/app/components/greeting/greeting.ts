@@ -1,10 +1,11 @@
-import { Component, input, Signal, signal } from '@angular/core';
+import { Component, input, model, Signal, signal } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 import { Sign } from 'crypto';
 
 @Component({
   selector: 'app-greeting',
   standalone: true,
-  imports: [],
+  imports: [FormsModule],
   templateUrl: './greeting.html',
   styleUrl: './greeting.scss'
 })

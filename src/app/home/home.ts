@@ -1,18 +1,22 @@
 import { Component, signal } from '@angular/core';
 import { Greeting } from '../components/greeting/greeting';
+import { FormsModule } from '@angular/forms';
+import { Counter } from '../components/counter/counter';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [Greeting],
+  imports: [Greeting, FormsModule, Counter],
   templateUrl: './home.html',
   styleUrl: './home.scss'
 })
 export class Home {
-  homeMessage = signal('Hello World!');
+  homeMessage = signal<string>('Hello World!');
+  name = 'mohsin';
   bgColor = 'red';
 
   keyHandler(event: KeyboardEvent) {
+    console.log(event.key);
     if (event.key === 'Enter') {
       this.bgColor = this.getRandomColor();
     }

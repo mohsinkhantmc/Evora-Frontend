@@ -1,3 +1,10 @@
-<p [style.background-color]="bgColor">home works!</p>
+<h2 [style.background-color]="bgColor">Home page</h2>
+
+<input [(ngModel)]="name" placeholder="Enter your name" />
+<h2>Hello, {{ name }}!</h2>
+
 <app-greeting [message]="homeMessage" />
+
+<app-counter />
+
 <input type="text" (keyup)="keyHandler($event)">

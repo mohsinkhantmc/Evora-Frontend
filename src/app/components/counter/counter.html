@@ -1,0 +1,5 @@
+<div class="parent"><div class="counter" [style.background-color]="bgColor">{{ counter() }}</div></div>
+
+<button (click)="increment()" (click)="keyHandler($event)">Increment</button>
+<button (click)="decrement()">Decrement</button>
+<button (click)="reset()">Reset</button>
